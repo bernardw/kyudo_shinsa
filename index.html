@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>弓道 審査 学科問題集 · Kyudo Shinsa Q&A</title>
+<meta name="description" content="弓道の昇段・称号審査 学科試験問題と解答例。Kyudo grading & title examination written questions with model answers, Japanese & English.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="appbar">
+  <div class="appbar-inner">
+    <div class="brand">
+      <span class="brand-mark">弓</span>
+      <div class="brand-text">
+        <h1 data-i18n="title">弓道 審査 学科問題集</h1>
+        <p class="tagline" data-i18n="tagline">昇段・称号審査 学科問題と解答例</p>
+      </div>
+    </div>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button data-lang="ja" class="active">日本語</button>
+      <button data-lang="en">EN</button>
+    </div>
+  </div>
+</header>
+
+<main id="app">
+  <!-- LIST VIEW -->
+  <section id="listView">
+    <div class="controls">
+      <div class="search-wrap">
+        <input id="search" type="search" autocomplete="off" />
+        <button id="resetBtn" class="link-btn" data-i18n="reset">クリア</button>
+      </div>
+
+      <div class="filter-group">
+        <span class="filter-label" data-i18n="filterDan">段位・称号</span>
+        <div id="danFilter" class="pills"></div>
+      </div>
+
+      <div class="filter-group">
+        <span class="filter-label" data-i18n="filterTag">タグ</span>
+        <div id="tagFilter" class="chips"></div>
+      </div>
+
+      <div class="filter-group">
+        <span class="filter-label" data-i18n="filterSource">出典</span>
+        <div id="sourceFilter" class="chips small"></div>
+      </div>
+    </div>
+
+    <div class="result-bar">
+      <span id="count"></span>
+    </div>
+
+    <div id="cards" class="cards"></div>
+    <p id="empty" class="empty" hidden data-i18n="noResults">該当する問題がありません。</p>
+  </section>
+
+  <!-- DETAIL VIEW -->
+  <article id="detailView" hidden>
+    <button id="backBtn" class="back-btn">&larr; <span data-i18n="back">一覧へ戻る</span></button>
+    <div id="detailContent"></div>
+  </article>
+</main>
+
+<footer class="site-foot">
+  <p data-i18n="footer">出典各サイトの内容をまとめた学習用資料です。各解答の典拠は主に『弓道教本』。</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
